@@ -8,8 +8,8 @@ rename-desktop-file: libresprite.desktop
 rename-icon: libresprite
 rename-mime-file: aseprite.xml
 finish-args:
-  - --socket=wayland
-  - --socket=fallback-x11
+  # This application does not support Wayland.
+  - --socket=x11
   - --share=ipc
   - --device=dri
   - --filesystem=home
