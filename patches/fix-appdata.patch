@@ -1,0 +1,30 @@
+From 0dec63442be4e245578c4d29d83982161ae0e08c Mon Sep 17 00:00:00 2001
+From: Sabri Ünal <yakushabb@gmail.com>
+Date: Sat, 26 Dec 2026 00:09:38 +0300
+Subject: [PATCH] Fix appdata
+
+---
+ desktop/io.github.libresprite.libresprite.metainfo.xml | 6 ++++++
+ 1 file changed, 6 insertions(+)
+
+diff --git a/desktop/io.github.libresprite.libresprite.metainfo.xml b/desktop/io.github.libresprite.libresprite.metainfo.xml
+index cdb507f..a4fb983 100644
+--- a/desktop/io.github.libresprite.libresprite.metainfo.xml
++++ b/desktop/io.github.libresprite.libresprite.metainfo.xml
+@@ -24,7 +24,13 @@
+ 	<url type="vcs-browser">https://github.com/LibreSprite/LibreSprite/</url>
+ 	<url type="contribute">https://github.com/LibreSprite/LibreSprite/blob/master/CONTRIBUTING.md</url>
+ 	<launchable type="desktop-id">libresprite.desktop</launchable>
++	<developer id="com.github.libresprite">
++		<name>LibreSprite Developers</name>
++	</developer>
+ 	<releases>
++		<release date="2026-10-03" version="1.3">
++			<url>https://github.com/LibreSprite/LibreSprite/releases/tag/v1.3</url>
++		</release>
+ 		<release date="2021-11-17" version="1.1-dev" />
+ 	</releases>
+ 	<provides>
+--
+libgit2 1.9.8
+

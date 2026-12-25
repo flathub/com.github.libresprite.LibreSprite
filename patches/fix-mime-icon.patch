@@ -1,0 +1,14 @@
+diff --git a/desktop/mime/aseprite.xml b/desktop/mime/aseprite.xml
+index 52b2adb..bb5ef59 100644
+--- a/desktop/mime/aseprite.xml
++++ b/desktop/mime/aseprite.xml
+@@ -7,6 +7,6 @@
+          </magic>
+          <glob pattern="*.ase"/>
+          <glob pattern="*.aseprite"/>
+-        <icon name="aseprite"/>
++        <icon name="com.github.libresprite.LibreSprite"/>
+   </mime-type>
+ </mime-info>
+
+
