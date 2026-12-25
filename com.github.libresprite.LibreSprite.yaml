@@ -1,11 +1,12 @@
 app-id: com.github.libresprite.LibreSprite
 runtime: org.freedesktop.Platform
-runtime-version: '25.08'
+runtime-version: '26.08'
 sdk: org.freedesktop.Sdk
 command: libresprite
 rename-appdata-file: io.github.libresprite.libresprite.metainfo.xml
 rename-desktop-file: libresprite.desktop
 rename-icon: libresprite
+rename-mime-file: aseprite.xml
 finish-args:
   - --socket=wayland
   - --socket=fallback-x11
@@ -44,8 +45,6 @@ modules:
       - -Wno-dev
       - -DWITH_DESKTOP_INTEGRATION=ON
       - -DCMAKE_POLICY_VERSION_MINIMUM=3.5
-    post-install:
-      - install -Dm644 /app/share/libresprite/data/icons/ase64.png /app/share/icons/hicolor/64x64/apps/libresprite.png
     sources:
   # use git, so that submodules don't have to be added as sources to the module
       - type: git
@@ -53,13 +52,13 @@ modules:
         tag: v1.3
         commit: cdb12a323ce5ec4fce3512bc6590a90228f15bb9
         x-checker-data:
+          is-main-source: true
           type: anitya
           project-id: 153525
           tag-template: v$version
           stable-only: true
 
-        # LibreSprite-provided meta does not currently contain developer information
-        # Until it does, we provide a version with developer information added
       - type: patch
-        path: patches/com.github.libresprite.libresprite.metainfo.xml.patch
-
+        paths:
+          - patches/fix-appdata.patch
+          - patches/fix-mime-icon.patch
